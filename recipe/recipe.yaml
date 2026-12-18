@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: redshift_connector
-  version: "2.1.17"
+  version: "2.2.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/aws/amazon-redshift-python-driver/archive/v${{ version }}.tar.gz
-  sha256: 7d0b639c3f7e38ce16660288dc4fa0da1d1d7dc2b2adb6753af1eabd7d32736b
+  sha256: e6d28c94e72a0339284b66d6afbf6dbe593a6f9c2cc6d9327dd324f1312d736a
 
 build:
   number: 0
